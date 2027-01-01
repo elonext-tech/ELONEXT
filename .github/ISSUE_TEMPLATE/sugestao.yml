@@ -1,0 +1,9 @@
+name: Sugestão
+description: Uma função nova ou uma melhoria.
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: O que você gostaria de fazer com o ELONEXT
+    validations:
+      required: true
